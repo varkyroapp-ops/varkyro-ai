@@ -1,0 +1,40 @@
+VARKYRO
+=======
+
+Copyright (c) 2026 VARKYRO (rebranding, modifications, and additions)
+
+Third-Party Origin & Attribution
+--------------------------------
+
+This project contains code derived from Conway-Research/automaton, which is
+licensed under the MIT License:
+
+  Copyright (c) 2026 Conway
+  Upstream: https://github.com/Conway-Research/automaton
+  License: MIT (see LICENSE)
+
+The upstream copyright notice and permission notice in LICENSE are retained
+in full compliance with the MIT License.
+
+Runtime Compatibility Note
+--------------------------
+
+Certain identifiers referencing Conway Cloud remain in the codebase solely for
+runtime interoperability with the external third-party Conway Cloud service,
+its cryptographic protocols, and backward compatibility with existing user
+configurations and test suites:
+
+- External API endpoints: https://api.conway.tech, https://social.conway.tech,
+  https://inference.conway.tech, https://app.conway.tech
+- Default x402 payment domain allowlist entry: conway.tech
+- SIWE/SIWS authentication domain: conway.tech
+- Wire-protocol signing prefixes required by the social relay:
+  "Conway:send:" and "Conway:poll:"
+- Environment variables & config keys: CONWAY_API_URL, CONWAY_API_KEY,
+  CONWAY_SANDBOX_ID, conwayApiUrl, conwayApiKey, registeredWithConway
+- External sandbox metadata path: /etc/conway/sandbox.json
+- Local state directory & config filenames: ~/.automaton/ and automaton.json
+  (retained to protect existing wallets, state databases, and security policy
+  patterns)
+- Internal adapter module path: src/conway/ and exported TypeScript symbols
+  (ConwayClient, AutomatonConfig, etc.) retained for API compatibility
